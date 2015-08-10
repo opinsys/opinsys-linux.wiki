@@ -47,8 +47,9 @@ Run:
     git fetch stable
     git checkout v4.0.6
     # Cherry pick/commit anything you want on top of it
+    edit opinsys.config.i386 # Update/create the default configuration
     edit Makefile # EXTRAVERSION = .opinsys1
-    git commit Makefile
+    git commit Makefile opinsys.config.i386
     git tag v4.0.6.opinsys1
 
 ## How to build mainline-based kernels
