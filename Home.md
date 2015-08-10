@@ -59,7 +59,7 @@ Run:
     cd opinsys-linux
     git checkout v4.0.6.opinsys1
     # Configure to meet your requirements.
-    make -j deb-pkg INSTALL_MOD_STRIP=1
+    make -j deb-pkg INSTALL_MOD_STRIP=1 KCONFIG_CONFIG=opinsys.config.$(dpkg-architecture -qDEB_BUILD_ARCH)
 
 ## How to create a new Ubuntu-based kernel release
 
