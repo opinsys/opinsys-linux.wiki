@@ -60,7 +60,7 @@ Run:
     cd opinsys-linux
     git checkout v4.0.6.opinsys1
     # Configure to meet your requirements.
-    make -j deb-pkg INSTALL_MOD_STRIP=1 KCONFIG_CONFIG=opinsys.config.$(dpkg-architecture -qDEB_BUILD_ARCH)
+    make -j$(nproc) deb-pkg INSTALL_MOD_STRIP=1 KCONFIG_CONFIG=opinsys.config.$(dpkg-architecture -qDEB_BUILD_ARCH)
 
 ## How to create a new Ubuntu-based kernel release
 
@@ -92,4 +92,4 @@ Run:
     cd opinsys-linux
     git checkout Ubuntu-3.13.0-55.94.opinsys1
     fakeroot debian/rules clean
-    DEB_BUILD_OPTIONS=parallel=5 AUTOBUILD=1 NOEXTRAS=1 skipabi=true skipmodule=true fakeroot debian/rules binary-generic binary-headers
+    DEB_BUILD_OPTIONS=parallel=$(proc) AUTOBUILD=1 NOEXTRAS=1 skipabi=true skipmodule=true fakeroot debian/rules binary-generic binary-headers
