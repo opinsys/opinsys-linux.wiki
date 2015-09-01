@@ -1,6 +1,6 @@
-# Welcome to the PuavoOS kernel wiki
+# Welcome to the Opinsys kernel wiki
 
-This wiki describes how PuavoOS kernels are maintained and built.
+This wiki describes how Opinsys maintains and builds kernels.
 
 First, there are some rules how the repository is managed:
 
@@ -12,16 +12,16 @@ First, there are some rules how the repository is managed:
 
 - Releases are tagged.
 
-PuavoOS sports two different kernel branches: *mainline-based* kernels
+Opinsys systems sports two different kernel branches: *mainline-based* kernels
 and *Ubuntu-based* kernels. Mainline-based kernels follow the stable
 repository from kernel.org and Ubuntu-based kernels follow Ubuntu's
 kernel repositories.
 
-PuavoOS kernel releases are always tagged and tag names follow upstream
+Kernel releases are always tagged and tag names follow upstream
 tag name schemes.
 
 For mainline-based kernels, tag names are of format
-`vVERSION.PATCHLEVEL.MINOR.EXTRAVERSION`. For example the first PuavoOS
+`vVERSION.PATCHLEVEL.MINOR.EXTRAVERSION`. For example the first
 kernel release based on stable kernel `v4.0.6` must be tagged as
 `v4.0.6.opinsys1`. The second kernel release based on `v4.0.6` must be
 tagged as `v4.0.6.opinsys2`, etc. `EXTRAVERSION` must reset when the
