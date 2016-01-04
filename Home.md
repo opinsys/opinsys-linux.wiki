@@ -79,6 +79,7 @@ Then, to create a new release on top of Ubuntu kernel release, run:
     fakeroot debian/rules clean
     "${HOME}/kteam-tools/maintscripts/maint-startnewrelease" --local
     # Cherry pick anything you want on top of it
+    # To edit configuration, edit files under debian.master/config and run debian/rules updateconfigs
     fakeroot debian/rules insertchanges
     edit debian.master/changelog # Set version, release, comments and author
     git commit debian.master/changelog
