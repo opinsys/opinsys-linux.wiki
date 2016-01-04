@@ -92,4 +92,4 @@ Run:
     cd opinsys-linux
     git checkout Ubuntu-3.13.0-55.94.opinsys1
     fakeroot debian/rules clean
-    DEB_BUILD_OPTIONS=parallel=$(proc) AUTOBUILD=1 NOEXTRAS=1 skipabi=true skipmodule=true fakeroot debian/rules binary-generic binary-headers
+    DEB_BUILD_OPTIONS=parallel=$(nproc) AUTOBUILD=1 NOEXTRAS=1 skipabi=true skipmodule=true fakeroot debian/rules binary-generic binary-headers
